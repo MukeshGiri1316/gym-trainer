@@ -70,7 +70,7 @@ export function BMI() {
   const markerPos = Math.min(Math.max(((bmi - 10) / 30) * 100, 0), 100);
 
   return (
-    <section id="bmi" className="w-full py-24 bg-dark text-text">
+    <section id="bmi" className="w-full py-24 bg-dark text-text overflow-hidden">
       <div className="max-w-8xl mx-auto px-5 md:px-10">
         <div className="grid lg:grid-cols-2 gap-16 items-start">
           {/* LEFT */}

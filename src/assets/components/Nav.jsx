@@ -46,7 +46,7 @@ export function Navbar({ activeSection }) {
             {[FaInstagram, FaYoutube, FaFacebookF].map((Icon, i) => (
               <button
                 key={i}
-                className="text-text/70 hover:text-gold transition-colors text-sm"
+                className="text-text/70 hover:text-gold transition-colors text-sm cursor-pointer"
               >
                 <Icon />
               </button>
@@ -73,7 +73,7 @@ export function Navbar({ activeSection }) {
               <button
                 key={l}
                 onClick={() => scrollTo(l)}
-                className="text-sm uppercase tracking-wider text-text/80 hover:text-gold transition-colors"
+                className="text-sm uppercase tracking-wider text-text/80 hover:text-gold transition-colors cursor-pointer"
               >
                 {l}
               </button>
@@ -83,7 +83,7 @@ export function Navbar({ activeSection }) {
           {/* CTA */}
           <button
             onClick={() => scrollTo("Contact")}
-            className="hidden md:inline-flex items-center gap-2 px-6 py-2.5 text-[11px] uppercase tracking-wider bg-gold text-dark font-semibold hover:opacity-90 transition"
+            className="hidden md:inline-flex items-center gap-2 px-6 py-2.5 text-[11px] uppercase tracking-wider bg-gold text-dark hover:opacity-90 transition cursor-pointer"
           >
             Book Session
           </button>

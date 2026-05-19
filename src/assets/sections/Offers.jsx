@@ -10,6 +10,9 @@ export function Offers() {
         style={{
           backgroundImage:
             "url('https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=1600&q=80')",
+          backgroundPosition: "center",
+          backgroundSize: "cover",
+          backgroundRepeat: "no-repeat"
         }}
       />
 
@@ -49,7 +52,7 @@ export function Offers() {
             {/* CTA */}
             <div className="flex flex-wrap gap-4">
               <button
-                className="btn-gold"
+                className="btn-gold px-4"
                 onClick={() =>
                   document
                     .getElementById("contact")

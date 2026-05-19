@@ -54,9 +54,9 @@ export function Hero() {
         >
           <button
             onClick={() => setVideoModal(true)}
-            className="flex items-center gap-4 group"
+            className="flex items-center gap-4 group cursor-pointer"
           >
-            <div className="w-12 h-12 md:w-14 md:h-14 rounded-full border border-gold flex items-center justify-center bg-gold-dim backdrop-blur-md group-hover:scale-110 transition">
+            <div className="w-12 h-12 md:w-14 md:h-14 rounded-full border border-gold flex items-center justify-center bg-gold-dim backdrop-blur-md group-hover:scale-110 transition duration-150">
               <FiPlay className="text-gold text-sm md:text-lg ml-[2px]" />
             </div>
 
@@ -109,14 +109,14 @@ export function Hero() {
             body, sharpen your mind, and claim the life you deserve.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4">
+          <div>
             <button
               onClick={() =>
                 document
                   .getElementById("contact")
                   ?.scrollIntoView({ behavior: "smooth" })
               }
-              className="px-6 md:px-8 py-3 bg-gold text-dark font-semibold uppercase tracking-wide hover:scale-[1.03] transition"
+              className="text-sm lg:text-base px-4 lg:px-6 xl:px-8 py-3 bg-gold text-dark uppercase tracking-wide hover:scale-[1.03] transition"
             >
               Begin Transformation
             </button>
@@ -124,15 +124,15 @@ export function Hero() {
         </motion.div>
 
         {/* ===== MOBILE STATS (LEFT ALIGNED) ===== */}
-        <div className="flex lg:hidden flex-col gap-3 mt-6 border-t border-gold-border pt-5 w-full">
+        <div className="flex md:hidden flex-col gap-3 mt-6 border-t border-gold-border pt-5 w-full">
           {[
             ["500+", "Clients Transformed"],
             ["12", "Years Experience"],
             ["98%", "Success Rate"],
           ].map(([n, l]) => (
             <div key={l}>
-              <div className="font-display text-xl text-gold">{n}</div>
-              <div className="text-[10px] uppercase text-text/50">{l}</div>
+              <div className="font-display text-2xl text-gold">{n}</div>
+              <div className="text-sm uppercase text-text/50">{l}</div>
             </div>
           ))}
         </div>
@@ -143,7 +143,7 @@ export function Hero() {
         variants={slideUp}
         initial="hidden"
         animate="show"
-        className="absolute bottom-0 right-0 z-10 hidden lg:flex"
+        className="absolute bottom-0 right-0 z-10 hidden md:flex"
       >
         {[
           ["500+", "Clients Transformed"],
@@ -152,10 +152,10 @@ export function Hero() {
         ].map(([n, l]) => (
           <div
             key={l}
-            className="min-w-[150px] px-6 py-6 border-l border-gold-border bg-black/40 backdrop-blur-lg"
+            className="min-w-[150px] px-2 lg:px-6 py-2 lg:py-6 border-l border-gold-border bg-black/40 backdrop-blur-lg"
           >
-            <div className="font-display text-4xl text-gold">{n}</div>
-            <div className="text-[11px] tracking-[0.15em] uppercase text-text/50 mt-2">
+            <div className="font-display text-xl lg:text-4xl text-gold">{n}</div>
+            <div className="text-[8px] lg:text-[11px] tracking-[0.15em] uppercase text-text/50 mt-2">
               {l}
             </div>
           </div>

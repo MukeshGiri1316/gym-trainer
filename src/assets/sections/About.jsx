@@ -75,7 +75,7 @@ export function About() {
 
             {/* CTA */}
             <button
-              className="btn-gold"
+              className="btn-gold py-2 px-4"
               onClick={() =>
                 document
                   .getElementById("contact")
