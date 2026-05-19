@@ -52,7 +52,7 @@ export function Offers() {
             {/* CTA */}
             <div className="flex flex-wrap gap-4">
               <button
-                className="btn-gold px-4"
+                className="btn-gold px-4 py-2"
                 onClick={() =>
                   document
                     .getElementById("contact")
